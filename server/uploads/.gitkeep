@@ -1,0 +1,7 @@
+# Uploads Directory
+
+This directory stores uploaded resume files.
+
+Files are automatically saved here when users upload resumes for analysis.
+
+Note: Add this directory to .gitignore to avoid committing uploaded files.
